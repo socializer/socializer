@@ -59,7 +59,7 @@ group :development do
   gem "i18n-tasks", "~> 1.2"
   gem "inch", "~> 0.8.0"
   gem "listen"
-  gem "rails_best_practices", "~> 1.23.0"
+  gem "rails_best_practices", "~> 1.25"
   gem "rake", "~> 13.0"
   # gem "ruby-lsp"
   # gem "ruby-lsp-rspec", require: false
