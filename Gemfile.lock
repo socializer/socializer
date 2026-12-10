@@ -166,7 +166,7 @@ GEM
       database_cleaner-core (~> 2.0)
     database_cleaner-core (2.1.0)
     date (3.6.0)
-    debug (1.11.1)
+    debug (1.11.2)
       irb (~> 1.10)
       reline (>= 0.3.8)
     diff-lcs (1.6.2)
@@ -271,7 +271,7 @@ GEM
     net-http (0.10.0)
       net-protocol (>= 0.3.0)
       uri (>= 0.11.1)
-    net-imap (0.6.8)
+    net-imap (0.6.9)
       date
       net-protocol
     net-pop (0.1.2)
@@ -624,7 +624,7 @@ GEM
     websocket-extensions (0.3.0)
     xpath (3.2.0)
       nokogiri (~> 1.8)
-    yard (0.9.46)
+    yard (0.9.47)
     yard-lint (1.15.0)
       yard (~> 0.9)
       zeitwerk (~> 2.6)
