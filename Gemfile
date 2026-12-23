@@ -42,7 +42,7 @@ group :development, :test do
   # gem "solargraph", "~> 0.50.0"
   # gem "solargraph-rails"
   # gem "solargraph-rails", "~> 1.0.0.pre.1"
-  gem "ruby-lsp-rails", require: false
+  # gem "ruby-lsp-rails", require: false
 
   gem "byebug"
   gem "factory_bot_rails"
