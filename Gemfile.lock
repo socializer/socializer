@@ -238,7 +238,7 @@ GEM
       rdoc (>= 4.0.0)
       reline (>= 0.4.2)
     json (3.3.2)
-    jwt (3.6.0)
+    jwt (3.6.1)
       base64
     language_server-protocol (3.17.0.6)
     lint_roller (1.1.0)
@@ -359,7 +359,7 @@ GEM
       omniauth-oauth (~> 1.2)
       rack
     ostruct (0.6.3)
-    parallel (2.3.1)
+    parallel (2.4.0)
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
@@ -462,7 +462,7 @@ GEM
       tsort
     readline (0.0.4)
       reline
-    regexp_parser (2.14.1)
+    regexp_parser (2.14.2)
     reline (0.8.0)
       io-console (~> 0.9)
     request_store (1.7.0)
@@ -521,7 +521,7 @@ GEM
     rubocop-rake (0.7.1)
       lint_roller (~> 1.1)
       rubocop (>= 1.72.1)
-    rubocop-rspec (3.11.0)
+    rubocop-rspec (3.12.0)
       lint_roller (~> 1.1)
       rubocop (~> 1.92)
     rubocop-rspec_rails (2.34.0)
